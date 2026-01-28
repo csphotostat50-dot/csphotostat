@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>C S Photostat | Online Service Center</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f2f2f2;
+}
+header {
+    background: #003cff;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+section {
+    padding: 20px;
+}
+.box {
+    background: white;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+}
+ul li {
+    margin: 8px 0;
+}
+.whatsapp {
+    display: inline-block;
+    background: #25D366;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 16px;
+}
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>C S Photostat</h1>
+<p>Online Form • Photostat • Lamination • Printout</p>
+</header>
+
+<section>
+<div class="box">
+<h2>Our Services</h2>
+<ul>
+<li>All Government & Private Online Forms</li>
+<li>Online Application Filling</li>
+<li>Photostat (Xerox)</li>
+<li>Printout (Black & Color)</li>
+<li>Lamination</li>
+<li>Aadhaar / PAN Related Services</li>
+<li>Any Type of Online Form</li>
+</ul>
+</div>
+
+<div class="box">
+<h2>Contact Details</h2>
+<p><strong>Mobile:</strong> 8825026353</p>
+<p><strong>Address:</strong> Vikram Chowk, Near Matador Stand, Jammu</p>
+
+<a class="whatsapp" href="https://wa.me/918825026353" target="_blank">
+Chat on WhatsApp
+</a>
+</div>
+</section>
+
+<footer>
+<p>© 2026 C S Photostat | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
